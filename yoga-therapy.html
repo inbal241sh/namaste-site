@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#46364a">
+<link rel="icon" type="image/png" sizes="64x64" href="deploy/favicon.png">
+<title>יוגה תרפיה שיקומית בקבוצה בשוהם | סטודיו נמסטה</title>
+<meta name="description" content="יוגה תרפיה שיקומית בקבוצה קטנה בשוהם בסטודיו נמסטה. תרגול עדין לכאבי גב, אחרי פציעה או ניתוח ולמגבלות בתנועה, כשכל אחד עובד בקצב שלו. שיעור היכרות.">
+<meta name="geo.region" content="IL">
+<meta name="geo.placename" content="שוהם">
+<link rel="canonical" href="https://www.namaste-shoham.com/yoga-therapy.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="יוגה תרפיה שיקומית בקבוצה בשוהם · סטודיו נמסטה">
+<meta property="og:description" content="תרגול עדין בקבוצה קטנה, לכאבים, שיקום ומגבלות בתנועה. בשוהם.">
+<meta property="og:url" content="https://www.namaste-shoham.com/yoga-therapy.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+ {"@type":"ListItem","position":1,"name":"בית","item":"https://www.namaste-shoham.com/"},
+ {"@type":"ListItem","position":2,"name":"יוגה בקבוצות","item":"https://www.namaste-shoham.com/yoga.html"},
+ {"@type":"ListItem","position":3,"name":"יוגה תרפיה","item":"https://www.namaste-shoham.com/yoga-therapy.html"}
+]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Service","serviceType":"שיעור יוגה תרפיה שיקומית בקבוצה","name":"יוגה תרפיה שיקומית בשוהם","areaServed":{"@type":"City","name":"שוהם"},"provider":{"@type":"HealthAndBeautyBusiness","name":"סטודיו נמסטה","@id":"https://www.namaste-shoham.com/#studio"},"description":"יוגה תרפיה שיקומית בקבוצה קטנה בשוהם: תרגול עדין לכאבים, שיקום ומגבלות בתנועה, בהתאמה אישית בתוך הקבוצה."}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* ======== סטודיו נמסטה · גיליון סגנונות משותף לכל העמודים ======== */
+:root{
+  --font:'Rubik',system-ui,sans-serif;
+  --bg:#46364a;
+  --ink:#f6ecef;
+  --ink-soft:#cfbac3;
+  --ink-faint:#9a8a95;
+  --lilac:#e3c6d0;
+  --lilac-2:#efd8de;
+  --gold:#d9b082;
+  --line:rgba(227,198,208,.2);
+  --card-bg:rgba(246,236,239,.045);
+  --icon-bg:rgba(227,198,208,.14);
+  --icon-ink:#3a2c3e;
+  --focus:#efd8de;
+  --frame:#1a1420;
+  --frame-shadow:rgba(0,0,0,.6);
+  --frame-shadow-lg:rgba(0,0,0,.5);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html,body{background:var(--bg);color:var(--ink);font-family:var(--font);font-weight:500;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{background:var(--frame);display:flex;justify-content:center}
+.app{width:100%;max-width:440px;background:var(--bg);min-height:100dvh;position:relative;overflow:clip;box-shadow:0 0 120px var(--frame-shadow)}
+@media(min-width:900px){body{padding:24px 0}.app{border-radius:28px;min-height:auto;box-shadow:0 40px 120px var(--frame-shadow-lg)}}
+
+h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.15;color:var(--ink);text-wrap:balance;overflow-wrap:break-word;min-width:0}
+h1,h2,h3,p,li,summary,blockquote{text-wrap:pretty}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:2px}
+
+/* ======== ניווט רב-עמודי ======== */
+.site-nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:transparent;border-bottom:1px solid transparent;transition:background-color .3s ease,border-color .3s ease,-webkit-backdrop-filter .3s ease,backdrop-filter .3s ease}
+.site-nav.scrolled,.site-nav:has(.nav-menu.open){background:rgba(70,54,74,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom-color:var(--line)}
+.site-nav .brand img{height:48px;filter:brightness(0) invert(1)}
+.nav-toggle{display:flex;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;background:none;border:none;cursor:pointer;padding:9px}
+.nav-toggle span{display:block;height:2px;width:100%;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .25s ease}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-menu{position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);display:none;flex-direction:column;padding:8px 10px 14px;box-shadow:0 24px 40px -20px var(--frame-shadow)}
+.nav-menu.open{display:flex}
+.nav-menu a{padding:13px 14px;border-radius:12px;font-size:15.5px;font-weight:600;color:var(--ink);transition:background-color .2s ease,color .2s ease}
+.nav-menu a:hover{background:var(--icon-bg)}
+.nav-menu a[aria-current="page"]{background:var(--icon-bg);color:var(--lilac)}
+.nav-menu .nav-sub{font-size:13.5px;font-weight:500;color:var(--ink-soft);padding-right:28px}
+.nav-menu .nav-caret{font-size:11px;opacity:.65;margin-inline-start:4px}
+.nav-menu .nav-cta{background:var(--lilac);color:var(--icon-ink);text-align:center;margin-top:8px}
+.nav-menu .nav-cta:hover{background:var(--lilac-2);color:var(--icon-ink)}
+
+/* ======== כותרת עמוד פנימי + פירורי לחם ======== */
+.page-hero{padding:34px 24px 6px;text-align:right}
+.page-hero.center{text-align:center}
+.breadcrumb{font-size:12.5px;color:var(--ink-faint);margin-bottom:14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.breadcrumb a{color:var(--ink-soft)}
+.breadcrumb a:hover{color:var(--ink)}
+.breadcrumb .sep{opacity:.5}
+.page-hero .ill{width:84px;height:84px;background:center/contain no-repeat;margin-bottom:14px}
+.page-hero.center .ill{margin-right:auto;margin-left:auto}
+.page-hero h1{font-size:32px;line-height:1.14;margin-bottom:10px}
+.page-hero .lv{font-size:12.5px;color:var(--gold);font-weight:600;margin-bottom:12px}
+.page-hero .lv .sep{font-size:9px;vertical-align:2px;margin:0 3px;opacity:.85}
+.page-hero .lead{font-size:16px;color:var(--ink-soft);line-height:1.75}
+
+/* ======== סקשן תוכן פנימי ======== */
+.page-section{padding:26px 24px;text-align:right}
+.page-section h2{font-size:22px;margin-bottom:14px}
+.page-section p{font-size:15px;color:var(--ink-soft);line-height:1.8}
+.page-section p + p{margin-top:12px}
+.page-img{width:100%;aspect-ratio:4/3;background-size:cover;background-position:center;border-radius:20px;border:1px solid var(--line);box-shadow:0 24px 48px -24px var(--frame-shadow)}
+.page-img.wide{aspect-ratio:16/10}
+
+.feature-list{list-style:none;display:flex;flex-direction:column;gap:11px;margin-top:8px}
+.feature-list li{position:relative;padding-right:26px;font-size:15px;color:var(--ink-soft);line-height:1.7}
+.feature-list li::before{content:"✦";position:absolute;right:0;top:2px;color:var(--gold);font-size:12px}
+
+.info-card{background:var(--card-bg);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:12px;text-align:right}
+.info-card .info-row{display:flex;gap:12px;font-size:14.5px;color:var(--ink-soft);line-height:1.6}
+.info-card .info-row b{color:var(--ink);font-weight:600;flex-shrink:0;min-width:78px}
+.info-card .info-row .i-ic{width:18px;height:18px;flex-shrink:0;color:var(--gold);margin-top:2px}
+
+.related{display:flex;flex-direction:column;gap:10px}
+.related a{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--card-bg);border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-weight:600;font-size:15px;color:var(--ink);transition:border-color .2s ease,background-color .2s ease}
+.related a:hover{border-color:var(--lilac-2);background:var(--icon-bg)}
+.related a .arrow{color:var(--lilac);font-size:18px}
+.related a .r-ill{width:46px;height:46px;flex-shrink:0;background:center/contain no-repeat}
+.related a .r-ill.ph{background-size:cover;background-position:center;border-radius:12px;border:1px solid var(--line)}
+.related a .r-txt{flex:1}
+.related a small{display:block;font-weight:500;font-size:12.5px;color:var(--ink-faint);margin-top:3px}
+
+/* ======== CTA בתוך עמוד פנימי ======== */
+.page-cta{text-align:center;padding:42px 24px 52px;position:relative}
+.page-cta::before{content:"";position:absolute;top:0;left:24px;right:24px;height:1px;background:var(--line)}
+.page-cta h2{font-size:23px;margin-bottom:12px}
+.page-cta p{color:var(--ink-soft);font-size:14.5px;margin-bottom:24px;line-height:1.7}
+.page-cta .btn{max-width:330px;margin:0 auto}
+
+/* ======== סקשנים מדף הבית ======== */
+section{padding:44px 24px}
+h2{font-size:28px;margin-bottom:20px}
+.prose{font-size:16px;color:var(--ink-soft);line-height:1.75}
+
+.hero{position:relative;overflow:hidden;color:var(--ink);text-align:center;background:var(--bg);display:flex;flex-direction:column}
+.hero-art{position:relative;width:100%;aspect-ratio:3/4;background:url('deploy/studio.jpg') center 55%/cover no-repeat}
+.hero-art::before{content:"";position:absolute;top:0;left:0;right:0;height:120px;z-index:1;background:linear-gradient(180deg,rgba(26,20,32,.5) 0%,rgba(26,20,32,.15) 55%,transparent 100%);pointer-events:none}
+.hero-art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 0%,transparent 30%,rgba(70,54,74,.4) 55%,rgba(70,54,74,.85) 78%,var(--bg) 100%)}
+.hero-inner{position:relative;z-index:2;padding:12px 24px 48px;margin-top:-140px;background:linear-gradient(180deg,transparent 0%,var(--bg) 60px)}
+.hero h1{font-size:42px;line-height:1.1;margin-bottom:8px;font-weight:800}
+.hero .hero-tag{font-size:17px;color:var(--lilac);font-weight:600;margin-bottom:22px}
+.hero .lead{font-size:16px;color:var(--ink);opacity:.95;font-weight:300;line-height:1.7}
+.hero .lead + .lead{margin-top:14px}
+.hero .lead-em{font-weight:600;opacity:1}
+.hero-btn{margin-top:28px}
+
+.intro p + p{margin-top:14px}
+.values{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+.values span{border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:13px;color:var(--ink);background:var(--card-bg)}
+
+.styles .head{text-align:center;margin-bottom:28px}
+.style-list{display:flex;flex-direction:column;gap:14px}
+.style{background:var(--card-bg);padding:22px 20px;border-radius:24px;border:1px solid var(--line);display:flex;flex-direction:column;gap:12px;text-align:right;transition:border-color .3s ease,background-color .3s ease}
+.style:hover{border-color:var(--lilac-2);background:var(--icon-bg)}
+.style-head{display:flex;align-items:center;gap:14px}
+.style-ill{width:56px;height:56px;flex-shrink:0;background:center/contain no-repeat}
+.style h3{font-size:20px;color:var(--ink);margin:0}
+.style .lv{font-size:12px;color:var(--gold);font-weight:600;margin-top:2px}
+.style .lv .sep{font-size:9px;vertical-align:2px;margin:0 3px;opacity:.85}
+.style p{font-size:14px;color:var(--ink-soft);line-height:1.7}
+.style .more{font-size:13px;color:var(--lilac);font-weight:600;margin-top:2px}
+a.style{cursor:pointer}
+
+.quiz{background:var(--bg)}
+.quiz .head{text-align:center;margin-bottom:22px}
+.quiz .head p{font-size:14.5px;color:var(--ink-soft)}
+.quiz-card{background:linear-gradient(145deg,rgba(227,198,208,.12),rgba(227,198,208,.03));border:1px solid var(--line);border-radius:28px;padding:26px 22px;min-height:400px;display:flex;flex-direction:column}
+.quiz-progress{display:flex;gap:6px;margin-bottom:22px}
+.quiz-progress span{flex:1;height:4px;border-radius:2px;background:rgba(227,198,208,.15);transition:background-color .3s ease}
+.quiz-progress span.on{background:var(--lilac)}
+.quiz-step{display:none;flex-direction:column;gap:18px;text-align:center;animation:fade .35s ease}
+.quiz-step.live{display:flex}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.quiz-q{font-size:20px;font-weight:700;color:var(--ink);line-height:1.3;margin-bottom:6px}
+.quiz-opts{display:flex;flex-direction:column;gap:10px;margin-top:6px}
+.quiz-opts button{background:rgba(246,236,239,.05);border:1px solid var(--line);color:var(--ink);padding:16px 18px;border-radius:16px;font-family:inherit;font-size:15px;font-weight:500;text-align:right;cursor:pointer;transition:background-color .25s ease,border-color .25s ease,transform .2s ease}
+.quiz-opts button:hover,.quiz-opts button:focus-visible{background:var(--icon-bg);border-color:var(--lilac)}
+.quiz-opts button:active{transform:scale(.98)}
+.quiz-result{display:none;flex-direction:column;gap:14px;text-align:center;align-items:center;animation:fade .4s ease}
+.quiz-result.live{display:flex}
+.quiz-result .r-ill-wrap{position:relative;width:120px;height:120px;margin-bottom:4px}
+.quiz-result .r-ill{position:absolute;inset:0;background:center/contain no-repeat;opacity:0;transition:opacity .35s ease}
+.quiz-result .r-ill.live{opacity:1}
+.quiz-result h3{font-size:24px}
+.quiz-result .r-tag{color:var(--gold);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+.quiz-result p{font-size:14.5px;color:var(--ink-soft);line-height:1.7;max-width:34ch}
+.quiz-result .r-note{font-size:12.5px;color:var(--ink-faint);max-width:32ch;border-top:1px solid var(--line);padding-top:12px;margin-top:2px}
+.quiz-result .r-actions{display:flex;flex-direction:column;gap:10px;width:100%;margin-top:6px}
+.quiz-result .r-actions .btn{width:100%}
+.quiz-reset{background:none;border:none;color:var(--ink-soft);font-family:inherit;font-size:13px;cursor:pointer;padding:8px;text-decoration:underline;text-underline-offset:3px}
+.quiz-reset:hover{color:var(--ink)}
+
+.pilates{background:var(--bg)}
+.pilates .head{text-align:center;margin-bottom:20px}
+.pilates-card{background:var(--card-bg);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.pilates-hero{padding:6px}
+.pilates-hero .big{aspect-ratio:16/10;background-size:cover;background-position:center;border-radius:16px}
+.pilates-hero .row{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+.pilates-hero .row .m{aspect-ratio:1;background-size:cover;background-position:center;border-radius:12px}
+.pilates-card .body{padding:22px 20px;text-align:right;display:flex;flex-direction:column;gap:14px}
+.pilates-card h3{font-size:22px}
+.pilates-card p{font-size:14.5px;color:var(--ink-soft);line-height:1.75}
+.pilates-card .btn-ghost{align-self:center;margin-top:4px}
+
+.faq{background:var(--bg)}
+.faq .head{text-align:center;margin-bottom:24px}
+.faq-list{display:flex;flex-direction:column;gap:10px}
+.faq details{background:var(--card-bg);border:1px solid var(--line);border-radius:20px;padding:0;overflow:hidden;transition:background-color .3s ease}
+.faq details[open]{background:var(--icon-bg)}
+.faq summary{padding:18px 20px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;font-weight:600;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--lilac);font-size:20px;transition:transform .25s ease;flex-shrink:0}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .a{padding:0 20px 20px;color:var(--ink-soft);font-size:14.5px;line-height:1.75}
+
+.form-card{background:var(--card-bg);border:1px solid var(--line);border-radius:24px;padding:24px 20px;margin-top:24px;text-align:right}
+.form-card h3{font-size:18px;margin-bottom:6px;text-align:center}
+.form-card .sub{font-size:14px;color:var(--ink-soft);text-align:center;margin-bottom:18px}
+.form-card .field{margin-bottom:12px}
+.form-card input[type=text],.form-card input[type=tel],.form-card input[type=email],.form-card textarea{width:100%;background:rgba(0,0,0,.2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--ink);font-family:inherit;font-size:15px;transition:border-color .25s ease;direction:rtl;text-align:right}
+.form-card input[type=tel]{font-feature-settings:"tnum"}
+.form-card input[type=tel]::placeholder{text-align:right}
+.form-card input:focus,.form-card textarea:focus{outline:none;border-color:var(--lilac)}
+.form-card input::placeholder,.form-card textarea::placeholder{color:var(--ink-faint)}
+.form-card textarea{min-height:88px;resize:vertical;line-height:1.5}
+.form-card .consent{display:flex;align-items:flex-start;gap:10px;margin:12px 0 16px;font-size:12.5px;color:var(--ink-soft);line-height:1.5;cursor:pointer}
+.form-card .consent input{accent-color:var(--lilac);margin-top:3px;flex-shrink:0}
+.form-card .consent a{color:var(--lilac);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+.form-card button{width:100%;background:var(--lilac);color:var(--icon-ink);border:none;padding:16px;border-radius:999px;font-weight:600;font-size:15px;cursor:pointer;transition:background-color .3s ease,transform .3s ease}
+.form-card button:hover{background:var(--lilac-2);transform:translateY(-2px)}
+
+.teacher{background:var(--bg)}
+.teacher .wrap{display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center}
+.teacher-img{width:220px;height:220px;border-radius:50%;background:url('deploy/jacqueline2.jpg') 53% 46%/380%;box-shadow:0 0 0 1px var(--line),0 24px 60px -24px var(--frame-shadow)}
+.teacher blockquote{font-size:20px;font-weight:500;line-height:1.5;color:var(--ink);position:relative;padding:0 24px;margin-top:8px}
+.teacher blockquote::before{content:"„";position:absolute;right:-4px;top:-28px;font-size:60px;color:var(--lilac);opacity:.6;line-height:1}
+.teacher .sig{color:var(--ink-soft);font-size:14px}
+
+.tmg{background:var(--bg)}
+.tmg .head{text-align:center;margin-bottom:22px}
+.tmg-wrap{position:relative}
+.tmg-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px}
+.tmg-track::-webkit-scrollbar{display:none}
+.tmg-card{flex:0 0 86%;scroll-snap-align:center;background:var(--card-bg);border:1px solid var(--line);border-radius:24px;padding:26px 22px;text-align:right;display:flex;flex-direction:column;gap:12px}
+.tmg-card .q{font-size:48px;color:var(--lilac);line-height:.5;height:22px;opacity:.55}
+.tmg-card p{font-size:15px;color:var(--ink);line-height:1.75}
+.tmg-card .who{font-size:13px;color:var(--gold);font-weight:600;margin-top:2px}
+.tmg-dots{display:flex;justify-content:center;gap:7px;margin-top:16px}
+.tmg-dots i{width:7px;height:7px;border-radius:50%;background:rgba(227,198,208,.2);transition:background-color .25s ease,transform .25s ease}
+.tmg-dots i.on{background:var(--lilac);transform:scale(1.25)}
+.tmg-cta{display:flex;justify-content:center;margin-top:22px}
+
+.workshop{background:var(--bg)}
+.workshop[hidden]{display:none}
+.workshop-card{background:linear-gradient(135deg,rgba(227,198,208,.1),rgba(227,198,208,.03));border:1px solid var(--line);border-radius:24px;padding:28px 22px;text-align:center}
+.workshop-tag{color:var(--gold);font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin-bottom:10px}
+.workshop-card h3{font-size:22px;margin-bottom:10px}
+.workshop-card .date{color:var(--lilac);font-size:15px;margin-bottom:16px}
+.workshop-card p{color:var(--ink-soft);font-size:14.5px;line-height:1.7;margin-bottom:22px}
+
+.studio-strip{padding-top:0}
+.studio-img{width:100%;aspect-ratio:4/3;background:url('deploy/studio.jpg') center 55%/cover no-repeat;border-radius:20px;border:1px solid var(--line);box-shadow:0 24px 48px -24px var(--frame-shadow)}
+.studio-cap{margin:14px auto 0;max-width:320px;text-align:center;color:var(--ink-soft);font-size:14px;line-height:1.55}
+
+.cta{background:var(--bg);color:var(--ink);text-align:center;padding:56px 24px 72px;position:relative}
+.cta::before{content:"";position:absolute;top:0;left:24px;right:24px;height:1px;background:var(--line)}
+.cta h2{font-size:26px;margin-bottom:14px}
+.cta .cta-sub{color:var(--ink-soft);font-size:15px;margin-bottom:28px;line-height:1.7}
+
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--lilac);color:var(--icon-ink);padding:16px 28px;border-radius:999px;font-weight:600;font-size:15px;transition:background-color .3s,transform .3s;box-shadow:0 20px 60px -15px var(--icon-bg);width:100%;justify-content:center}
+.btn:hover{background:var(--lilac-2);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--lilac);border:1px solid var(--lilac);box-shadow:none;padding:12px 24px;font-size:14px;width:auto}
+.btn-ghost:hover{background:var(--icon-bg);color:var(--ink);border-color:var(--lilac-2)}
+.btn svg{width:18px;height:18px}
+
+.wa-float{position:fixed;bottom:20px;left:20px;z-index:50;display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:var(--lilac);color:var(--icon-ink);box-shadow:0 0 0 4px rgba(227,198,208,.18),0 12px 30px -10px rgba(0,0,0,.55);transition:transform .25s ease}
+.wa-float svg{width:28px;height:28px;fill:currentColor}
+.wa-float:hover{transform:translateY(-3px);background:var(--lilac-2)}
+@media(min-width:900px){.wa-float{left:calc(50% - 220px + 20px)}}
+
+.a11y-float{position:fixed;bottom:20px;right:20px;z-index:50;display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:rgba(70,54,74,.72);color:var(--gold);border:1px solid rgba(217,176,130,.35);cursor:pointer;box-shadow:0 6px 16px -8px rgba(0,0,0,.5);opacity:.75;transition:transform .25s ease,opacity .25s ease}
+.a11y-float:hover,.a11y-float:focus-visible{opacity:1}
+.a11y-float svg{width:24px;height:24px;fill:currentColor}
+.a11y-float:hover{transform:translateY(-3px)}
+@media(min-width:900px){.a11y-float{right:calc(50% - 220px + 20px)}}
+
+.a11y-dialog{width:min(92vw,420px);max-height:84vh;border:1px solid var(--line);border-radius:22px;background:var(--bg);color:var(--ink);padding:0;overflow:hidden}
+.a11y-dialog::backdrop{background:rgba(26,20,32,.72)}
+.a11y-dialog .d-head{display:flex;align-items:center;justify-content:space-between;padding:20px 22px;border-bottom:1px solid var(--line)}
+.a11y-dialog h2{font-size:19px;margin:0}
+.a11y-dialog .d-close{background:var(--icon-bg);border:none;color:var(--ink);width:34px;height:34px;border-radius:50%;font-size:18px;cursor:pointer;line-height:1}
+.a11y-dialog .d-body{padding:20px 22px;overflow-y:auto;max-height:64vh;text-align:right;font-size:13.5px;line-height:1.75;color:var(--ink-soft)}
+.a11y-dialog .d-body h3{font-size:14.5px;color:var(--ink);margin:16px 0 6px}
+.a11y-dialog .d-body h3:first-child{margin-top:0}
+.a11y-dialog .d-body ul{padding-right:18px;margin:6px 0}
+.a11y-dialog .d-body li{margin-bottom:4px}
+.a11y-dialog .d-body a{color:var(--lilac);text-decoration:underline;text-underline-offset:2px}
+
+.foot{background:#2e2233;color:var(--ink-faint);padding:32px 24px;text-align:center;font-size:13px}
+.foot .f-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px;margin-bottom:18px}
+.foot .f-links a{color:var(--ink-soft);font-size:13.5px}
+.foot .f-links a:hover{color:var(--ink)}
+.foot .social-row{display:flex;justify-content:center;align-items:center;gap:16px;margin-bottom:20px}
+.foot .social{width:38px;height:38px;border-radius:50%;background:rgba(246,236,239,.06);border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;transition:background-color .25s ease,color .25s ease}
+.foot .social:hover{background:var(--icon-bg);color:var(--ink)}
+.foot .social svg{width:18px;height:18px;fill:currentColor}
+.foot .phone{color:var(--ink-soft)}
+.foot img{height:70px;margin:0 auto;filter:brightness(0) invert(1);opacity:.9}
+.foot .credits{margin-top:14px;font-size:11px;line-height:1.7}
+.foot .credits a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:2px}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+</style>
+</head>
+<body>
+<div class="app">
+
+<nav class="site-nav">
+  <a class="brand" href="index.html"><img src="deploy/logo.png" alt="סטודיו נמסטה"></a>
+  <button class="nav-toggle" aria-label="תפריט" aria-controls="navmenu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="nav-menu" id="navmenu">
+    <a href="index.html">בית</a>
+    <a href="yoga.html" aria-current="page">יוגה בקבוצות <span class="nav-caret">▾</span></a>
+    <a href="yoga-ashtanga.html" class="nav-sub">אשטנגה</a>
+    <a href="yoga-vinyasa.html" class="nav-sub">ויניאסה</a>
+    <a href="yoga-hatha.html" class="nav-sub">האטה</a>
+    <a href="yoga-yin.html" class="nav-sub">ין יוגה</a>
+    <a href="yoga-therapy.html" class="nav-sub" aria-current="page">יוגה תרפיה</a>
+    <a href="private.html">יוגה תרפיה אישי 1:1</a>
+    <a href="pilates.html">פילאטיס</a>
+    <a href="workshops.html">סדנאות</a>
+    <a href="about.html">אודות</a>
+    <a href="contact.html" class="nav-cta">יצירת קשר</a>
+  </div>
+</nav>
+
+<main>
+  <div class="page-hero">
+    <nav class="breadcrumb" aria-label="פירורי לחם">
+      <a href="index.html">בית</a><span class="sep">›</span><a href="yoga.html">יוגה בקבוצות</a><span class="sep">›</span><span>יוגה תרפיה</span>
+    </nav>
+    <div class="ill" style="background-image:url('assets/styles/therapy.png')"></div>
+    <h1>יוגה תרפיה שיקומית</h1>
+    <p class="lv">שיקומי <span class="sep">✦</span> עדין <span class="sep">✦</span> בקבוצה קטנה</p>
+    <p class="lead">יוגה תרפיה שיקומית בקבוצה היא בשביל מי שחי עם כאב, פציעה או מגבלה בתנועה. קבוצה קטנה שבה כל אחד עובד בקצב שלו, עם מה שהגוף מאפשר באותו יום.</p>
+  </div>
+
+  <section class="page-section">
+    <h2>מה זה יוגה תרפיה שיקומית</h2>
+    <p>תרגול יוגה שנבנה סביב מה שהגוף יכול עכשיו. עובדים על הפחתת כאב, שחרור מתח שנאגר והחזרה הדרגתית של טווחי התנועה והביטחון בגוף. העבודה עדינה, בלי להעמיס ובלי להכריח.</p>
+  </section>
+
+  <section class="page-section">
+    <h2>על מה עובדים בשיעור</h2>
+    <ul class="feature-list">
+      <li>תנוחות עדינות שמותאמות למצב של כל מתרגל, עם עזרים שתומכים בגוף.</li>
+      <li>חיזוק הדרגתי של השרירים שתומכים בגב ובמפרקים.</li>
+      <li>שחרור אזורים שאוגרים מתח: גב תחתון, צוואר וכתפיים.</li>
+      <li>נשימה שעוזרת להרגיע את הגוף ולהוריד את רמת הכאב.</li>
+      <li>תנועה בטוחה ביומיום: לקום, להתכופף ולשבת בלי לחשוש.</li>
+    </ul>
+  </section>
+
+  <section class="page-section">
+    <h2>למי זה מתאים</h2>
+    <ul class="feature-list">
+      <li>לכאבי גב תחתון, צוואר וכתפיים.</li>
+      <li>אחרי פציעה אורתופדית או ניתוח, כחלק מחזרה לתנועה.</li>
+      <li>למגבלות כרוניות או כאב מתמשך.</li>
+      <li>למי שמרגיש שתרגול רגיל "גדול עליו" כרגע.</li>
+    </ul>
+  </section>
+
+  <section class="page-section">
+    <h2>מה מרגישים בתרגול קבוע</h2>
+    <p>הכאב מטריד פחות, התנועה נעשית חופשית יותר, והביטחון בגוף חוזר לאט. בקבוצה הקטנה כל אחד מתקדם בקצב שלו, בלי השוואות.</p>
+    <div class="info-card" style="margin-top:16px">
+      <div class="info-row"><svg class="i-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg><b>מסגרת</b><span>קבוצה קטנה, עד 10 מתאמנים, עם יחס אישי.</span></div>
+      <div class="info-row"><svg class="i-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="4" y="13" width="4" height="7" rx="1"/><rect x="10" y="9" width="4" height="11" rx="1"/><rect x="16" y="5" width="4" height="15" rx="1"/></svg><b>רמה</b><span>לכל הרמות, עם התאמות לפי המתרגלים.</span></div>
+    </div>
+  </section>
+
+  <section class="page-section">
+    <h2>סגנונות נוספים</h2>
+    <div class="related">
+      <a href="private.html"><span class="r-ill" style="background-image:url('assets/styles/therapy.png')"></span><span class="r-txt">יוגה תרפיה אישי 1:1<small>שיעור אישי, התאמה עמוקה</small></span><span class="arrow">›</span></a>
+      <a href="yoga-yin.html"><span class="r-ill" style="background-image:url('assets/styles/yin.png')"></span><span class="r-txt">ין יוגה<small>רגוע ומשחרר</small></span><span class="arrow">›</span></a>
+      <a href="yoga-hatha.html"><span class="r-ill" style="background-image:url('assets/styles/hatha.png')"></span><span class="r-txt">האטה<small>עדין וקלאסי, טוב להתחלה</small></span><span class="arrow">›</span></a>
+    </div>
+  </section>
+
+  <section class="page-cta">
+    <h2>מתמודדים עם כאב או שיקום?</h2>
+    <p>כתבו לי בוואטסאפ, ונחשוב יחד אם הקבוצה מתאימה או שעדיף להתחיל בשיעור אישי.</p>
+    <a class="btn" href="https://wa.me/972542062058?text=היי,%20עניין%20אותי%20שיעור%20יוגה%20תרפיה">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
+      כתבו לי בוואטסאפ
+    </a>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="f-links">
+    <a href="yoga.html">יוגה בקבוצות</a>
+    <a href="private.html">שיעורים פרטיים</a>
+    <a href="pilates.html">פילאטיס</a>
+    <a href="workshops.html">סדנאות</a>
+    <a href="about.html">אודות</a>
+    <a href="contact.html">יצירת קשר</a>
+  </div>
+  <div class="social-row">
+    <a href="tel:+972542062058" class="phone">054-206-2058</a>
+    <a class="social" href="https://www.instagram.com/jacky_yoga_pilates/" aria-label="אינסטגרם">
+      <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2 0 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.9.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c0 1.2-.2 1.8-.4 2.2a3.6 3.6 0 0 1-.9 1.4 3.6 3.6 0 0 1-1.4.9c-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2 0-1.8-.2-2.2-.4a3.6 3.6 0 0 1-1.4-.9 3.6 3.6 0 0 1-.9-1.4c-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c0-1.2.2-1.8.4-2.2a3.6 3.6 0 0 1 .9-1.4 3.6 3.6 0 0 1 1.4-.9c.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2Zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.5-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.5.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.5 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1a3.3 3.3 0 0 0-.8-1.3 3.3 3.3 0 0 0-1.3-.8c-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4Zm0 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4ZM17.6 6a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/></svg>
+    </a>
+    <a class="social" href="https://www.facebook.com/jackyogashoham/" aria-label="פייסבוק">
+      <svg viewBox="0 0 24 24"><path d="M13.5 21.6v-7.9h2.6l.4-3.1h-3V8.6c0-.9.3-1.5 1.6-1.5h1.7V4.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.4v3.1h2.7v7.9h3.4Z"/></svg>
+    </a>
+  </div>
+  <img src="deploy/logo.png" alt="סטודיו נמסטה">
+  <p class="credits">© סטודיו נמסטה · שוהם · <a href="files/privacy.pdf" target="_blank" rel="noopener">מדיניות פרטיות</a> · <a href="#" class="a11y-link">הצהרת נגישות</a></p>
+</footer>
+
+</div>
+
+<a class="wa-float" href="https://wa.me/972542062058?text=היי,%20אשמח%20לתאם%20שיעור%20היכרות" aria-label="וואטסאפ">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
+</a>
+
+<button class="a11y-float" type="button" aria-label="הצהרת נגישות" aria-haspopup="dialog">
+  <svg viewBox="0 0 24 24"><circle cx="12" cy="3.6" r="2"/><path d="M20 7.5c0 .6-.4 1-1 1.1l-4 .7v3.3l1.9 6.1c.2.6-.1 1.2-.7 1.4-.6.2-1.2-.1-1.4-.7L12.5 15h-1L9.7 19.4c-.2.6-.8.9-1.4.7-.6-.2-.9-.8-.7-1.4L9.5 12.6V9.3l-4-.7A1.1 1.1 0 0 1 4 7.5c.1-.6.6-1 1.3-.9L10 7.4c1.3.2 2.7.2 4 0l4.7-.8c.7-.1 1.2.3 1.3.9Z"/></svg>
+</button>
+
+<dialog class="a11y-dialog" id="a11y">
+  <div class="d-head">
+    <h2>הצהרת נגישות</h2>
+    <button class="d-close" type="button" aria-label="סגירה">✕</button>
+  </div>
+  <div class="d-body">
+    <p>סטודיו נמסטה רואה חשיבות רבה במתן שירות שוויוני לכלל הלקוחות, ופועל כדי שהאתר והסטודיו יהיו נגישים לאנשים עם מוגבלות.</p>
+    <h3>נגישות האתר</h3>
+    <p>האתר נבנה בהתאם להמלצות התקן הישראלי (ת"י 5568) ולהנחיות WCAG 2.0 ברמה AA, ככל שהדבר אפשרי בפלטפורמה שבה הוא בנוי.</p>
+    <h3>נגישות הסטודיו</h3>
+    <p>לבירור פרטים על נגישות המקום הפיזי (כניסה, חניה והתאמות לשיעורים) ניתן לפנות אלינו מראש, ונשמח לסייע ולהתאים.</p>
+    <h3>יצירת קשר בנושא נגישות</h3>
+    <ul>
+      <li>רכזת נגישות: ז'קלין</li>
+      <li>טלפון: <a href="tel:+972542062058">054-206-2058</a></li>
+      <li>דוא"ל: <a href="mailto:info@namaste-shoham.com">info@namaste-shoham.com</a></li>
+    </ul>
+    <p>הצהרה זו עודכנה בדצמבר 2026 ותמשיך להתעדכן ככל שהאתר משתפר.</p>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var nav=document.querySelector('.site-nav');
+  if(nav){
+    var onScroll=function(){ nav.classList.toggle('scrolled',(window.scrollY||document.documentElement.scrollTop||0)>8); };
+    onScroll();
+    window.addEventListener('scroll',onScroll,{passive:true});
+  }
+  var toggle=document.querySelector('.nav-toggle');
+  var menu=document.getElementById('navmenu');
+  if(toggle&&menu){
+    toggle.addEventListener('click',function(){
+      var open=menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    menu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){ menu.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); });
+    });
+  }
+  var dlg=document.getElementById('a11y');
+  if(!dlg)return;
+  var open=function(){ typeof dlg.showModal==='function'?dlg.showModal():dlg.setAttribute('open',''); };
+  var close=function(){ typeof dlg.close==='function'?dlg.close():dlg.removeAttribute('open'); };
+  var fab=document.querySelector('.a11y-float');
+  if(fab)fab.addEventListener('click',open);
+  document.querySelectorAll('.a11y-link').forEach(function(l){ l.addEventListener('click',function(e){e.preventDefault();open();}); });
+  var x=dlg.querySelector('.d-close');
+  if(x)x.addEventListener('click',close);
+  dlg.addEventListener('click',function(e){ if(e.target===dlg)close(); });
+})();
+</script>
+</body>
+</html>
