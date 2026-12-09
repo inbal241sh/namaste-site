@@ -87,7 +87,7 @@ html,body{overflow-x:clip}
 html,body{background:var(--bg);color:var(--ink);font-family:var(--font);font-weight:500;line-height:1.6;-webkit-font-smoothing:antialiased}
 body{background:var(--frame);display:flex;justify-content:center}
 .app{width:100%;max-width:440px;background:var(--bg);min-height:100dvh;position:relative;overflow:clip;box-shadow:0 0 120px var(--frame-shadow)}
-@media(min-width:900px){body{padding:24px 0}.app{border-radius:28px;min-height:auto;box-shadow:0 40px 120px var(--frame-shadow-lg)}}
+
 
 h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.15;color:var(--ink);text-wrap:balance;overflow-wrap:break-word;min-width:0}
 h1,h2,h3,p,li,summary,blockquote{text-wrap:pretty}
@@ -236,6 +236,9 @@ a.style{cursor:pointer}
 .pilates-card h3{font-size:22px}
 .pilates-card p{font-size:14.5px;color:var(--ink-soft);line-height:1.75}
 .pilates-card .btn-ghost{align-self:center;margin-top:4px}
+.pilates-points{list-style:none;display:flex;flex-direction:column;gap:10px;padding:0;margin:0}
+.pilates-points li{position:relative;padding-right:26px;font-size:14.5px;color:var(--ink);line-height:1.5}
+.pilates-points li::before{content:"✦";position:absolute;right:0;top:0;color:var(--gold);font-size:13px}
 
 .faq{background:var(--bg)}
 .faq .head{text-align:center;margin-bottom:24px}
@@ -289,6 +292,7 @@ a.style{cursor:pointer}
 .workshop[hidden]{display:none}
 .workshop-card{background:linear-gradient(135deg,rgba(227,198,208,.1),rgba(227,198,208,.03));border:1px solid var(--line);border-radius:24px;padding:28px 22px;text-align:center}
 .workshop-tag{color:var(--gold);font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin-bottom:10px}
+.workshop-img{aspect-ratio:4/5;background:url('deploy/hero.png') center/cover no-repeat;border-radius:16px;margin-bottom:18px}
 .workshop-card h3{font-size:22px;margin-bottom:10px}
 .workshop-card .date{color:var(--lilac);font-size:15px;margin-bottom:16px}
 .workshop-card p{color:var(--ink-soft);font-size:14.5px;line-height:1.7;margin-bottom:22px}
@@ -311,13 +315,13 @@ a.style{cursor:pointer}
 .wa-float{position:fixed;bottom:20px;left:20px;z-index:50;display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:var(--lilac);color:var(--icon-ink);box-shadow:0 0 0 4px rgba(227,198,208,.18),0 12px 30px -10px rgba(0,0,0,.55);transition:transform .25s ease}
 .wa-float svg{width:28px;height:28px;fill:currentColor}
 .wa-float:hover{transform:translateY(-3px);background:var(--lilac-2)}
-@media(min-width:900px){.wa-float{left:calc(50% - 220px + 20px)}}
+@media(min-width:900px){.wa-float{left:calc(50% - 260px + 20px)}}
 
 .a11y-float{position:fixed;bottom:20px;right:20px;z-index:50;display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:rgba(70,54,74,.72);color:var(--gold);border:1px solid rgba(217,176,130,.35);cursor:pointer;box-shadow:0 6px 16px -8px rgba(0,0,0,.5);opacity:.75;transition:transform .25s ease,opacity .25s ease}
 .a11y-float:hover,.a11y-float:focus-visible{opacity:1}
 .a11y-float svg{width:24px;height:24px;fill:currentColor}
 .a11y-float:hover{transform:translateY(-3px)}
-@media(min-width:900px){.a11y-float{right:calc(50% - 220px + 20px)}}
+@media(min-width:900px){.a11y-float{right:calc(50% - 260px + 20px)}}
 
 .a11y-dialog{width:min(92vw,420px);max-height:84vh;border:1px solid var(--line);border-radius:22px;background:var(--bg);color:var(--ink);padding:0;overflow:hidden}
 .a11y-dialog::backdrop{background:rgba(26,20,32,.72)}
@@ -346,6 +350,60 @@ a.style{cursor:pointer}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 
+.nav-group,.nav-drop{display:contents}
+/* ==== desktop >=900px ==== */
+@media(min-width:900px){
+body{padding:0}
+.app{max-width:1440px;min-height:auto;box-shadow:none;margin:0 auto}
+.site-nav{padding:14px 56px}
+.site-nav .brand img{height:64px}
+.nav-toggle{display:none}
+.nav-menu{position:static;display:flex;flex-direction:row;align-items:center;gap:2px;background:none;border:0;box-shadow:none;padding:0}
+.nav-group{display:block;position:relative}
+.nav-group>a{display:inline-flex;align-items:center}
+.nav-drop{position:absolute;top:100%;right:0;display:flex;flex-direction:column;gap:2px;background:rgba(58,44,62,.97);border:1px solid var(--line);border-radius:16px;padding:8px;min-width:180px;box-shadow:0 24px 50px -18px var(--frame-shadow);visibility:hidden;opacity:0;transform:translateY(6px);transition:opacity .18s ease,transform .18s ease,visibility 0s linear .35s}
+.nav-group:hover .nav-drop,.nav-group:focus-within .nav-drop{visibility:visible;opacity:1;transform:translateY(2px);transition-delay:0s}
+.nav-drop .nav-sub{display:block;padding:10px 14px;font-size:14px}
+.nav-menu a{padding:9px 13px;font-size:14.5px;white-space:nowrap}
+.nav-menu .nav-cta{margin-top:0;margin-inline-start:10px;padding:10px 22px}
+.hero-art{aspect-ratio:auto;height:70vh;min-height:460px;max-height:660px;background-position:center 45%}
+.hero-inner{margin-top:-220px;padding:12px 24px 72px;max-width:860px;margin-inline:auto;background:none}
+.hero-art::after{background:linear-gradient(180deg,transparent 0%,transparent 25%,rgba(70,54,74,.45) 50%,rgba(70,54,74,.9) 75%,var(--bg) 100%)}
+.hero h1{font-size:56px}
+.hero .hero-tag{font-size:19px}
+.hero .lead{font-size:17px;max-width:62ch;margin-inline:auto}
+section{padding:72px 56px}
+h2{font-size:34px}
+.head{max-width:860px;margin-inline:auto}
+.style-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:1080px;margin:0 auto}
+.quiz-card{max-width:680px;margin:0 auto}
+.pilates-card{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.pilates-hero{padding:10px}
+.pilates-hero .row{grid-template-columns:repeat(4,1fr)}
+.pilates-hero .row .m{aspect-ratio:1}
+.pilates-card .body{padding:40px 44px;justify-content:center;gap:16px}
+.pilates-card .body p{font-size:15.5px}
+.pilates-card .btn-ghost{align-self:flex-start;margin-top:8px}
+.teacher .wrap{max-width:860px;margin:0 auto}
+.tmg-track{max-width:1080px;margin:0 auto}
+.tmg-card{flex:0 0 342px}
+.workshop-card{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1fr 1.15fr;gap:32px;align-items:center;text-align:right;padding:32px}
+.workshop-img{aspect-ratio:3/4;margin:0;max-height:460px;width:100%}
+.workshop-body{display:flex;flex-direction:column;align-items:flex-start}
+.workshop-card .btn{width:auto}
+.faq-list{max-width:860px;margin:0 auto}
+.cta .cta-sub{max-width:62ch;margin-inline:auto;margin-bottom:28px}
+.form-card{max-width:560px;margin-inline:auto}
+.btn{width:auto;padding-inline:36px}
+.form-card button{width:100%}
+.studio-img{max-width:1080px;margin:0 auto;aspect-ratio:21/9}
+.studio-cap{max-width:520px}
+.prose{font-size:17px;max-width:72ch;margin-inline:auto}
+.page-hero,.page-section,.page-cta{max-width:920px;margin-inline:auto}
+.page-hero{padding-top:48px}
+.wa-float{left:28px}
+.a11y-float{right:28px}
+}
 </style>
 </head>
 <body>
@@ -356,12 +414,16 @@ a.style{cursor:pointer}
   <button class="nav-toggle" aria-label="תפריט" aria-controls="navmenu" aria-expanded="false"><span></span><span></span><span></span></button>
   <div class="nav-menu" id="navmenu">
     <a href="index.html" aria-current="page">בית</a>
+    <div class="nav-group">
     <a href="yoga.html">יוגה בקבוצות <span class="nav-caret">▾</span></a>
+    <div class="nav-drop">
     <a href="yoga-ashtanga.html" class="nav-sub">אשטנגה</a>
     <a href="yoga-vinyasa.html" class="nav-sub">ויניאסה</a>
     <a href="yoga-hatha.html" class="nav-sub">האטה</a>
     <a href="yoga-yin.html" class="nav-sub">ין יוגה</a>
     <a href="yoga-therapy.html" class="nav-sub">יוגה תרפיה</a>
+    </div>
+    </div>
     <a href="private.html">יוגה תרפיה אישי 1:1</a>
     <a href="pilates.html">פילאטיס</a>
     <a href="workshops.html">סדנאות</a>
@@ -515,13 +577,20 @@ a.style{cursor:pointer}
     <div class="pilates-hero">
       <div class="big" role="img" aria-label="שיעור פילאטיס בקבוצה בסטודיו" style="background-image:url('assets/pilates/pil-main.jpg')"></div>
       <div class="row">
+        <div class="m" role="img" aria-label="תרגול פילאטיס בקבוצה" style="background-image:url('assets/pilates/pil-2.jpg')"></div>
         <div class="m" role="img" aria-label="תרגול עם טבעת פילאטיס" style="background-image:url('assets/pilates/pil-3.jpg')"></div>
+        <div class="m" role="img" aria-label="תרגול מזרן בסטודיו" style="background-image:url('assets/pilates/pil-4.jpg')"></div>
         <div class="m" role="img" aria-label="תרגול ליבה בקבוצה" style="background-image:url('assets/pilates/pil-5.jpg')"></div>
       </div>
     </div>
     <div class="body">
-      <h3>פילאטיס</h3>
       <p>השיעורים מתמקדים בבניית כוח הליבה, שיפור הגמישות, שיווי משקל וקואורדינציה. בתרגול קבוע תרגישו איך הגוף מתחזק, היציבה משתפרת והתחושה הפיזית והאנרגטית מתאזנת ומתחדשת.</p>
+      <ul class="pilates-points">
+        <li>קבוצות קטנות ויחס אישי</li>
+        <li>מתאים לכל הרמות, גם למתחילים</li>
+        <li>חיזוק ליבה, יציבה וגמישות</li>
+        <li>כל הציוד מסופק בסטודיו</li>
+      </ul>
       <a href="pilates.html" class="btn btn-ghost">קראו עוד על פילאטיס</a>
     </div>
   </div>
@@ -570,11 +639,14 @@ a.style{cursor:pointer}
 <!-- להסתיר את הסקשן כשאין סדנה: הוסיפי hidden לתגית section למטה -->
 <section class="workshop">
   <div class="workshop-card">
+    <div class="workshop-img" role="img" aria-label="תרגול יוגה שיקומית בסדנה"></div>
+    <div class="workshop-body">
     <p class="workshop-tag">הסדנה הקרובה</p>
     <h3>יוגה תרפיה לגב התחתון</h3>
     <p class="date">יום שישי · 25.12 · <span dir="ltr">13:00–14:30</span></p>
     <p>שעה וחצי מרוכזת בגב התחתון: מתיחות, שחרור וחיזוק עדין של הליבה. בלי ניסיון קודם. עשרה מקומות.</p>
     <a href="https://sadna.namaste-shoham.com/" class="btn">לפרטים והרשמה</a>
+    </div>
   </div>
 </section>
 
