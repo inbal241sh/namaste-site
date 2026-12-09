@@ -239,6 +239,13 @@ a.style{cursor:pointer}
 .pilates-points{list-style:none;display:flex;flex-direction:column;gap:10px;padding:0;margin:0}
 .pilates-points li{position:relative;padding-right:26px;font-size:14.5px;color:var(--ink);line-height:1.5}
 .pilates-points li::before{content:"✦";position:absolute;right:0;top:0;color:var(--gold);font-size:13px}
+.therapy1on1{background:var(--bg)}
+.therapy1on1 .head{text-align:center;margin-bottom:20px}
+.t11-card{background:var(--card-bg);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.t11-img{aspect-ratio:16/10;background:url('assets/therapy-11.jpg') center 30%/cover no-repeat}
+.t11-body{padding:22px 20px;text-align:right;display:flex;flex-direction:column;gap:14px}
+.t11-body p{font-size:14.5px;color:var(--ink-soft);line-height:1.75}
+.t11-body .btn-ghost{align-self:center}
 
 .faq{background:var(--bg)}
 .faq .head{text-align:center;margin-bottom:24px}
@@ -403,6 +410,11 @@ h2{font-size:34px}
 .studio-img{max-width:1080px;margin:0 auto;aspect-ratio:21/9}
 .studio-cap{max-width:520px}
 .prose{font-size:17px;max-width:72ch;margin-inline:auto}
+.t11-card{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;align-items:stretch}
+.t11-img{aspect-ratio:auto;min-height:340px;height:100%}
+.t11-body{padding:36px 40px;justify-content:center}
+.t11-body p{font-size:15.5px}
+.t11-body .btn-ghost{align-self:flex-start}
 .page-hero,.page-section,.page-cta{max-width:920px;margin-inline:auto}
 .page-hero{padding-top:48px}
 .wa-float{left:28px}
@@ -596,6 +608,20 @@ h2{font-size:34px}
         <li>כל הציוד מסופק בסטודיו</li>
       </ul>
       <a href="pilates.html" class="btn btn-ghost">קראו עוד על פילאטיס</a>
+    </div>
+  </div>
+</section>
+
+<section class="therapy1on1">
+  <div class="head">
+    <h2>יוגה תרפיה בשיעור אישי 1:1</h2>
+    <p class="prose">ליווי אישי למי שמתמודד עם כאב, פציעה או מגבלה בתנועה.</p>
+  </div>
+  <div class="t11-card">
+    <div class="t11-img" role="img" aria-label="ז'קלין מלווה מתרגלת בתנוחת כלב מביט מטה בשיעור אישי"></div>
+    <div class="t11-body">
+      <p>עובדים אחד על אחד, בקצב של הגוף שלך. בונים תרגול שמותאם בדיוק למצב שלך — להפחית כאב, לשחרר מתח שנאגר, ולהחזיר בהדרגה את הגמישות ואת הביטחון בתנועה.</p>
+      <a href="private.html" class="btn btn-ghost">קראו עוד על שיעורים פרטיים</a>
     </div>
   </div>
 </section>
