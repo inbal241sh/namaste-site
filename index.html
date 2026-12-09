@@ -266,6 +266,10 @@ a.style{cursor:pointer}
 .form-card .consent a{color:var(--lilac);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
 .form-card button{width:100%;background:var(--lilac);color:var(--icon-ink);border:none;padding:16px;border-radius:999px;font-weight:600;font-size:15px;cursor:pointer;transition:background-color .3s ease,transform .3s ease}
 .form-card button:hover{background:var(--lilac-2);transform:translateY(-2px)}
+.form-success{text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 0;animation:fade .4s ease}
+.form-success .fs-ic{width:64px;height:64px;border-radius:50%;background:var(--lilac);color:var(--icon-ink);font-size:30px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.form-success h3{font-size:20px;margin:0}
+.form-success p{font-size:14.5px;color:var(--ink-soft)}
 
 .teacher{background:var(--bg)}
 .teacher .wrap{display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center}
@@ -674,14 +678,38 @@ h2{font-size:34px}
     כתבו לי בוואטסאפ
   </a>
 
-  <form class="form-card" action="#" method="post" onsubmit="event.preventDefault();alert('הטופס הזה הוא דוגמה. ב-Wix חברי אותו לטופס האמיתי של האתר.');">
+  <form class="form-card" id="contact-form" action="https://api.web3forms.com/submit" method="post">
     <h3>או השאירו פרטים</h3>
     <p class="sub">אחזור אליכם בהקדם</p>
+    <input type="hidden" name="access_key" value="7eeb23c5-a0a4-4497-8ca4-f2f1e950d811">
+    <input type="hidden" name="subject" value="פנייה חדשה מהאתר - סטודיו נמסטה">
+    <input type="hidden" name="from_name" value="סטודיו נמסטה - טופס יצירת קשר">
+    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
     <div class="field"><input type="text" name="שם" placeholder="שם" required></div>
     <div class="field"><input type="tel" name="נייד" placeholder="נייד" required></div>
     <label class="consent"><input type="checkbox" required><span>אני מאשר/ת לסטודיו נמסטה ליצור איתי קשר בהתאם ל<a href="files/privacy.pdf" target="_blank" rel="noopener">מדיניות הפרטיות</a></span></label>
     <button type="submit">שליחה</button>
+    <p class="form-status" aria-live="polite" style="margin:10px 0 0;font-size:14px;display:none"></p>
   </form>
+  <script>
+  (function(){
+    var f=document.getElementById('contact-form');
+    if(!f)return;
+    var st=f.querySelector('.form-status');
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var btn=f.querySelector('button[type="submit"]');
+      btn.disabled=true;st.style.display='block';st.textContent='שולח...';
+      fetch(f.action,{method:'POST',body:new FormData(f)})
+        .then(function(r){return r.json()})
+        .then(function(d){
+          if(d.success){f.innerHTML='<div class="form-success"><div class="fs-ic">✓</div><h3>הפנייה נשלחה בהצלחה!</h3><p>תודה! אחזור אליכם בהקדם.</p></div>';f.scrollIntoView({behavior:'smooth',block:'center'});return;}
+          st.textContent='משהו השתבש. אפשר לכתוב לנו בוואטסאפ: 054-206-2058';btn.disabled=false;
+        })
+        .catch(function(){st.textContent='משהו השתבש. אפשר לכתוב לנו בוואטסאפ: 054-206-2058';btn.disabled=false;});
+    });
+  })();
+  </script>
 </section>
 
 <footer class="foot">
